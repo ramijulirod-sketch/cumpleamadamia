@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Nuestra Historia</title>
+<meta name="claude:search" content="Juego romántico en pixel art 2D, en español, estilo retro de 8 bits con fondo de pasto. Pulsas Iniciar y sigues una historia con diálogos de texto y algunas decisiones: una pareja se conoce, se enamora, se hace novia, vive aventuras juntos y termina casándose. También conocido como novela visual o visual novel romántica.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <div id="stage">
+    <canvas id="c" width="320" height="180"></canvas>
+    <div id="chap"></div>
+    <div id="menu" class="ov"><h1>Feliz<br>Cumpleaños</h1><p>Una historia de amor en pixeles</p><button class="btn" id="go">▶ INICIAR</button></div>
+    <div id="end" class="ov hide"><h1>FIN</h1><p>Andrea y Julian vivieron felices para siempre</p><button class="btn" id="back">VOLVER AL MENÚ</button></div>
+  </div>
+  <div id="box"><div id="who" class="hide"></div><div id="txt">Pulsa INICIAR para comenzar la historia.</div><div id="opts"></div><span id="nx" class="hide">▼</span></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
